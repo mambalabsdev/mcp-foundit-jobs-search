@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-foundit-jobs-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-foundit-jobs-search"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
