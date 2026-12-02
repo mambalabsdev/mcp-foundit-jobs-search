@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-foundit-jobs-search",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "MCP server for Foundit Jobs Search. Jobs in India, Singapore, and Malaysia by keyword and city. Runs on Apify. Clay-ready output.",
   "type": "module",
   "bin": {
