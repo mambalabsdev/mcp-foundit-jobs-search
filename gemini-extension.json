@@ -1,0 +1,25 @@
+{
+  "name": "mcp-foundit-jobs-search",
+  "version": "1.0.3",
+  "description": "MCP server for Foundit Jobs Search. Jobs in India, Singapore, and Malaysia by keyword and city. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-foundit-jobs-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-foundit-jobs-search"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
