@@ -1,0 +1,48 @@
+{
+  "name": "mamba-foundit-jobs-search",
+  "displayName": "Foundit Jobs Search",
+  "version": "1.0.3",
+  "description": "MCP server for Foundit Jobs Search. Jobs in India, Singapore, and Malaysia by keyword and city. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/foundit-jobs-search",
+  "repository": "https://github.com/mambalabsdev/mcp-foundit-jobs-search",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "foundit",
+    "monster india",
+    "india jobs",
+    "job scraper",
+    "hiring signals",
+    "job listings"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/foundit-jobs-search",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-foundit-jobs-search/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-foundit-jobs-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-foundit-jobs-search@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
