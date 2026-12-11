@@ -20,6 +20,8 @@ An MCP server for the Mamba Labs Foundit Jobs Search actor on Apify. Foundit job
 
 Give search terms and optional cities. The actor reads Foundit's public job search and returns one row per job: title, company, location, salary range, experience, skills, industries, functions, posting date, applicants, and links. Each term and city pair is one search. Pick the India, Singapore, or Malaysia site and filter by days since posting.
 
+New on 2026-12-11: every row also carries `posted_days_ago` and `applicants_per_day`.
+
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
 ## Quick start
