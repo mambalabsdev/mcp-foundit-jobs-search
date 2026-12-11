@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Foundit Jobs Search actor on Apify. Foundit jobs in India, Singapore, and Malaysia by keyword and city.
 
+![Foundit Jobs Search output sample](docs/screenshots/foundit-jobs-search.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
