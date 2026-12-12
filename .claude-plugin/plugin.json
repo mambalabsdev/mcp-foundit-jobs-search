@@ -1,7 +1,7 @@
 {
   "name": "mamba-foundit-jobs-search",
   "displayName": "Foundit Jobs Search",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Foundit Jobs Search. Jobs in India, Singapore, and Malaysia by keyword and city. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -38,7 +38,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-foundit-jobs-search@1.0.3"
+        "@mambalabsdev/mcp-foundit-jobs-search@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
